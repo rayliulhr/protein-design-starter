@@ -1,0 +1,11 @@
+name: protein-design-starter
+channels: [conda-forge]
+dependencies:
+  - python>=3.10
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - biopython
+  - pytest
+  - pip

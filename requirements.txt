@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+biopython>=1.83
+pytest>=8
+# optional, only to re-run ProteinMPNN (scripts/run_proteinmpnn.sh): torch (CPU build is fine)
+# optional, only to execute the notebook: jupyter nbconvert
