@@ -1,6 +1,6 @@
 # protein-design-starter: a fixed-backbone sequence-design baseline, benchmarked against ProteinMPNN
 
-**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/protein-evidence?project=protein-design-starter).** Switch between benchmark metrics to compare the baseline with ProteinMPNN.
+**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/protein-evidence?project=protein-design-starter).** Switch between benchmark metrics to compare the baseline with ProteinMPNN. [Project entry on my website](https://hongruiliu.org/code.html#project-protein-design-starter)
 
 A small, tested Python project that walks through the full loop of **structure-based protein sequence design** (inverse folding) on public structures: take a backbone, design a sequence for it, then ask whether the sequence recovers the native one and whether an independent structure predictor folds it back onto the target.
 
